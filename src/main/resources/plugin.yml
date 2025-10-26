@@ -4,3 +4,5 @@ main: com.jodexindustries.testpacketevents.TestPacketEvents
 api-version: '1.21'
 authors: [ _Jodex__ ]
 website: https://www.jodex.xyz
+depend:
+  - packetevents
